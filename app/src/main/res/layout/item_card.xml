@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    app:useCompatPadding="true"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">  <!-- <<< SÍMBOLO ">" AÑADIDO AQUÍ -->
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp">
+
+        <!-- Cara frontal (visible cuando no descubierto) -->
+        <TextView
+            android:id="@+id/tvFront"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="\?"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:visibility="visible"
+            android:background="@color/card_back"
+            android:padding="8dp"/>
+
+        <!-- Cara trasera con contenido (visible cuando descubierto) -->
+        <TextView
+            android:id="@+id/tvBack"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="contenido"
+            android:textSize="18sp"
+            android:visibility="gone"
+            android:background="@color/card_front"
+            android:padding="8dp"/>
+    </FrameLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Memoria Guaraní</string>
+    <string name="title_play">Jugar</string>
+    <string name="title_reset">Reiniciar</string>
+</resources>
